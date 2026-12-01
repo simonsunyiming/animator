@@ -27,3 +27,16 @@ input[type="range"] { width: 100%; margin: 0; }
   .canvas { width: min(100%, 42dvh); }
   .control-panel { border-right: 0; padding: 18px; }
 }
+
+.animator-panel { margin-top: 16px; border-top: 1px solid #aeb5a8; padding-top: 12px; }
+.animator-panel summary { cursor: pointer; }
+.animator-controls, .code-panel { display: grid; gap: 10px; min-width: 0; }
+.animator-controls { margin-top: 12px; }
+.animator-playback { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.code-header { display: flex; align-items: center; justify-content: space-between; }
+.code-editor { height: 220px; overflow: hidden; border-radius: 4px; background: #0d0d1a; }
+.code-editor .cm-editor { width: 100%; height: 100%; }
+.animator-editor.collapsed .code-editor-wrap, .animator-editor.collapsed .reference { display: none; }
+.reference-group { margin: 8px 0; }
+.reference-row { overflow-wrap: anywhere; }
+.reference-desc { margin-left: 6px; }
